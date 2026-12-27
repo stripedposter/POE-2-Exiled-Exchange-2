@@ -11,16 +11,16 @@ Exiled Exchange 2 is a trading tool for Path of Exile 2. It provides advanced se
 ## 🔥 Key Features
 
 ### Advanced Item Search
-- Real-time item indexing from all major trading sources
-- Advanced filters for stats, mods, and item properties
-- Save and share your favorite search queries
-- Bulk search for multiple items simultaneously
+- Real-time item indexing from all major trading sources.
+- Advanced filters for stats, mods, and item properties.
+- Save and share your favorite search queries.
+- Bulk search for multiple items simultaneously.
 
 ### Market Intelligence
-- Historical price charts for all tradeable items
-- Price alerts for watched items
-- Market trend predictions and analysis
-- Highly accurate price predictions using machine learning
+- Historical price charts for all tradeable items.
+- Price alerts for watched items.
+- Market trend predictions and analysis.
+- Highly accurate price predictions using machine learning.
 
 ### User Experience
 - Lightning-fast search with optimized algorithms
